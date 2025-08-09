@@ -1,0 +1,86 @@
+[
+  {
+    "nco_code": "8322",
+    "job_title": "Heavy Motor Vehicle Driver",
+    "skills": ["Commercial driving license", "Vehicle maintenance", "Defensive driving", "Safety training"],
+    "career_path": ["Fleet Supervisor", "Transport Manager", "Operations Head"],
+    "demand_level": "High"
+  },
+  {
+    "nco_code": "2151",
+    "job_title": "Electrical Engineer",
+    "skills": ["Circuit design", "Power systems", "AutoCAD", "Safety standards"],
+    "career_path": ["Senior Engineer", "Engineering Manager", "Plant Head"],
+    "demand_level": "High"
+  },
+  {
+    "nco_code": "2512",
+    "job_title": "Software Developer",
+    "skills": ["JavaScript", "APIs", "Databases", "Version control"],
+    "career_path": ["Senior Developer", "Tech Lead", "Engineering Manager"],
+    "demand_level": "High"
+  },
+  {
+    "nco_code": "2431",
+    "job_title": "Marketing Specialist",
+    "skills": ["SEO", "Content strategy", "Analytics", "Campaign management"],
+    "career_path": ["Senior Marketer", "Marketing Manager", "Head of Marketing"],
+    "demand_level": "Medium"
+  },
+  {
+    "nco_code": "5223",
+    "job_title": "Retail Sales Associate",
+    "skills": ["Customer service", "POS handling", "Product knowledge", "Merchandising"],
+    "career_path": ["Senior Sales", "Store Supervisor", "Store Manager"],
+    "demand_level": "Medium"
+  },
+  {
+    "nco_code": "8341",
+    "job_title": "Forklift Operator",
+    "skills": ["Forklift certification", "Warehouse safety", "Inventory handling"],
+    "career_path": ["Warehouse Associate", "Warehouse Supervisor", "Logistics Manager"],
+    "demand_level": "Medium"
+  },
+  {
+    "nco_code": "7112",
+    "job_title": "Carpenter",
+    "skills": ["Blueprint reading", "Woodworking", "Measurement", "Tool safety"],
+    "career_path": ["Senior Carpenter", "Site Supervisor", "Construction Manager"],
+    "demand_level": "Medium"
+  },
+  {
+    "nco_code": "5311",
+    "job_title": "Nurse",
+    "skills": ["Patient care", "Medication administration", "Vitals monitoring", "Infection control"],
+    "career_path": ["Senior Nurse", "Charge Nurse", "Nursing Manager"],
+    "demand_level": "High"
+  },
+  {
+    "nco_code": "2411",
+    "job_title": "Accountant",
+    "skills": ["Bookkeeping", "Tax compliance", "Financial reporting", "ERP systems"],
+    "career_path": ["Senior Accountant", "Finance Manager", "CFO"],
+    "demand_level": "Medium"
+  },
+  {
+    "nco_code": "7223",
+    "job_title": "Welder",
+    "skills": ["MIG/TIG welding", "Blueprint reading", "Metal fabrication", "Safety procedures"],
+    "career_path": ["Senior Welder", "Fabrication Supervisor", "Production Manager"],
+    "demand_level": "Medium"
+  },
+  {
+    "nco_code": "7111",
+    "job_title": "Mason",
+    "skills": ["Bricklaying", "Plastering", "Measurement", "Site safety"],
+    "career_path": ["Senior Mason", "Site Supervisor", "Construction Manager"],
+    "demand_level": "Low"
+  },
+  {
+    "nco_code": "1349",
+    "job_title": "Operations Coordinator",
+    "skills": ["Scheduling", "Process optimization", "Documentation", "Communication"],
+    "career_path": ["Operations Executive", "Operations Manager", "General Manager"],
+    "demand_level": "High"
+  }
+]
